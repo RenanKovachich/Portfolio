@@ -1,3 +1,26 @@
+# Atualização ChessGame v6.0.0
+
+Esta cópia parte do último ZIP do portfólio salvo na conversa. O card do
+ChessGame foi destacado no começo dos projetos, com captura real do aplicativo,
+métricas de validação local e links para código e Releases. Mantidos os demais
+projetos, PDFs de currículo, contatos, idioma e tema.
+
+Se você já fez outras alterações no repositório Portfolio, **não substitua
+a pasta toda**: compare/integre somente `index.html`, `style.css` e
+`js/main.js`, copie `assets/chessgame-v6.png` e preserve o restante. Teste
+português/inglês, filtros e mobile. O link Releases leva à página do repositório,
+sem afirmar que a v6 já está publicada.
+
+No Git Bash, na pasta do repositório Portfolio, após revisar os arquivos:
+
+```bash
+git add index.html style.css js/main.js assets/chessgame-v6.png
+git commit -m "Feature ChessGame v6 in portfolio"
+git push
+```
+
+---
+
 # Renan Kovachich — Portfólio profissional
 
 Portfólio pessoal bilíngue, desenvolvido em HTML, CSS e JavaScript, com foco em automação de processos, integração de sistemas e análise de dados.
