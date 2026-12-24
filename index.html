@@ -1,459 +1,230 @@
-<!DOCTYPE html>
-<html lang="pt">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!--=============== FAVICON ===============-->
-        <link rel="shortcut icon" href="./assets/icon.svg" type="image/x-icon">
-        
-        <!--=============== REMIX ICONS ===============-->
-        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="./style.css">
-
-        <title>Renan Kovachich</title>
-    </head>
-    <body>
-        <!--=============== HEADER ===============-->
-        <header class="profile container">
-            <!-- Theme button -->
-            <i class="ri-moon-line change-theme" id="theme-button"></i> 
-
-            <div class="profile__container grid">
-                <div class="profile__data">
-                    <div class="profile__border">
-                        <div class="profile__perfil">
-                            
-                            <img src="./assets/foto.svg" alt="">
-                        </div>
-                    </div>
-
-                    <h2 class="profile__name">Renan Kovachich</h2>
-                    <h3 class="profile__profession">Web developer</h3>
-
-                    <ul class="profile__social">
-
-                        <a href="https://www.instagram.com/renan.kv" target="_blank" class="profile__social-link">
-                            <i class="ri-instagram-line"></i>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/renan-kovachich/" target="_blank" class="profile__social-link">
-                            <i class="ri-linkedin-box-line"></i>
-                        </a>
-
-                        <a href="https://github.com/RenanKovachich" target="_blank" class="profile__social-link">
-                            <i class="ri-github-line"></i>
-                        </a>
-
-                        <a href="https://wakatime.com/@renankv" target="_blank" class="profile__social-link">
-                            <i class="ri-rhythm-line"></i>
-                        </a>
-
-                    </ul>
-                </div>
-
-
-                <div class="profile__buttons">
-                    
-                    <a download="" href="./assets/curriculo.pdf" class="button">
-                        Download CV <i class="ri-download-line"></i>
-                    </a>
-
-                    <div class="profile__buttons-small">
-                        
-                        <a href="https://api.whatsapp.com/send?phone=11973134243&text=Ol%C3%A1" target="_blank" class="button button__small button__gray">
-                            <i class="ri-whatsapp-line"></i>
-                        </a>
-                        
-                        <a href="http://m.me/renankovachich" target="_blank" class="button button__small button__gray">
-                            <i class="ri-messenger-line"></i>
-                        </a>
-                    </div>
-                </div>
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Renan Kovachich — automação de processos, integração de sistemas e análise de dados. Portfólio profissional bilíngue.">
+  <link rel="canonical" href="https://renankovachich.github.io/Portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Renan Kovachich | Portfólio profissional">
+  <meta property="og:description" content="Automação de processos, integração de sistemas e análise de dados. Portfólio bilíngue em português e inglês.">
+  <meta property="og:url" content="https://renankovachich.github.io/Portfolio/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f8fc">
+  <title>Renan Kovachich | Automação e Sistemas</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-key="skip">Pular para o conteúdo</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Renan Kovachich">
+        <span class="monogram">RK<span>.</span></span>
+        <span class="brand-name">Renan Kovachich</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal" data-aria="nav">
+        <a href="#about" data-key="nav.about">Sobre</a>
+        <a href="#experience" data-key="nav.experience">Experiência</a>
+        <a href="#skills" data-key="nav.skills">Competências</a>
+        <a href="#projects" data-key="nav.projects">Projetos</a>
+        <a href="#contact" data-key="nav.contact">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language" aria-label="Idioma / Language" role="group">
+          <button type="button" class="lang-button selected" data-lang="pt" aria-pressed="true" lang="pt">PT</button>
+          <button type="button" class="lang-button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro" title="Ativar modo escuro"><span class="theme-icon" aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="location"><span class="location-dot" aria-hidden="true"></span><span data-key="location">São Paulo, Brasil · Disponível para oportunidades remotas</span></div>
+          <h1 id="hero-title">Renan<br>Kovachich<span>.</span></h1>
+          <p class="hero-role" data-key="hero.role">Automação de processos, integração de sistemas e dados.</p>
+          <p class="hero-intro" data-key="hero.intro">Transformo desafios corporativos em soluções com Python, SQL e APIs. Atuo na CCEE, onde combino tecnologia e conhecimento de negócio para simplificar operações e gerar resultados mensuráveis.</p>
+          <div class="hero-actions">
+            <a class="button primary cv-link" href="assets/curriculo.pdf" download="Renan_Kovachich_Curriculo_PT.pdf"><span class="download-icon" aria-hidden="true">↓</span><span data-key="download">Baixar currículo</span></a>
+            <a class="button secondary" href="mailto:renankor5@gmail.com" data-key="contact.me">Entre em contato</a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/renan-kovachich/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span class="social-in" aria-hidden="true">in</span> LinkedIn</a>
+            <a href="https://github.com/RenanKovachich" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><span class="github-icon" aria-hidden="true">⌘</span> GitHub</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="portrait-frame">
+              <img class="portrait" src="assets/foto.svg" alt="Renan Kovachich" width="764" height="891" fetchpriority="high">
             </div>
-        </header>
+            <div class="profile-info">
+              <span class="profile-label" data-key="current.role.label">Atualmente</span>
+              <h2 data-key="current.role">Analista Júnior na CCEE</h2>
+              <p data-key="current.study">Pós-graduação em Tech Management · FIAP</p>
+            </div>
+          </div>
+          <div class="metric-grid">
+            <article class="metric"><strong data-key="metric.tickets.value">9.000+</strong><span data-key="metric.tickets">chamados processados</span></article>
+            <article class="metric"><strong>300 h</strong><span data-key="metric.hours">de trabalho economizadas*</span></article>
+          </div>
+          <p class="metric-note" data-key="metric.note">*Economia estimada a partir das automações desenvolvidas na CCEE.</p>
+        </div>
+      </div>
+    </section>
 
-        <!--=============== MAIN ===============-->
-        <main class="main">
-            <section class="filters container">
-                <!--=============== FILTERS TABS ===============-->
-                <ul class="filters__content">
-                    <button class="filters__button filter-tab-active" data-target="#projects">
-                        Projetos
-                    </button>
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="experience-title" data-key="experience.title">Trajetória profissional</h2>
+          <p data-key="experience.subtitle">Da experiência em educação digital à automação de operações no setor elétrico.</p>
+        </div>
+        <div class="experience-grid">
+          <article class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-marker active" aria-hidden="true"></span>
+              <div class="timeline-title"><span class="company">CCEE</span><span class="date" data-key="exp.1.date">Nov 2024 – Atual</span></div>
+              <h3 data-key="exp.1.role">Analista de Administração de Agentes e Contratos Júnior</h3>
+              <p class="organization" data-key="ccee.name">Câmara de Comercialização de Energia Elétrica</p>
+              <p data-key="exp.1.description">Desenvolvimento de automações e integrações de sistemas para otimizar fluxos operacionais, validar dados, apoiar a gestão de contratos e acompanhar prazos regulatórios.</p>
+              <ul class="impact-list">
+                <li data-key="exp.1.impact1">Mais de 9.000 chamados movimentados com auxílio de soluções automatizadas.</li>
+                <li data-key="exp.1.impact2">Economia estimada de 300 horas de trabalho e redução de erros operacionais.</li>
+              </ul>
+              <div class="tags"><span>Python</span><span>SQL</span><span>REST APIs</span><span>Power Automate</span></div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <div class="timeline-title"><span class="company">CCEE</span><span class="date" data-key="exp.2.date">Mai 2024 – Nov 2024</span></div>
+              <h3 data-key="exp.2.role">Estagiário — Administração de Agentes e Contratos</h3>
+              <p data-key="exp.2.description">Automação de rotinas com Python e SQL, análises de dados e elaboração de relatórios e dashboards para acompanhamento de processos.</p>
+              <div class="tags"><span>Python</span><span>Oracle SQL</span><span>Power BI</span></div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <div class="timeline-title"><span class="company">Belas Artes</span><span class="date" data-key="exp.3.date">Abr 2023 – Abr 2024</span></div>
+              <h3 data-key="exp.3.role">Jovem Aprendiz — Operações de Ensino Digital</h3>
+              <p class="organization">Centro Universitário Belas Artes de São Paulo (FEBASP)</p>
+              <p data-key="exp.3.description">Apoio a operações de ensino a distância, produção de conteúdos digitais e manutenção de recursos web.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </article>
+          <aside class="education-panel" id="education" aria-labelledby="education-title">
+            <h3 id="education-title" data-key="education.title">Formação</h3>
+            <article class="edu-item">
+              <div class="edu-logo fiap" aria-hidden="true">FIAP</div>
+              <div><h4 data-key="edu.1.title">Pós-graduação em Tech Management</h4><p>FIAP</p><p class="date" data-key="edu.1.date">Mar 2026 – Fev 2027 (previsão)</p></div>
+            </article>
+            <article class="edu-item">
+              <div class="edu-logo unip" aria-hidden="true">UNIP</div>
+              <div><h4 data-key="edu.2.title">Bacharelado em Ciência da Computação</h4><p>Universidade Paulista</p><p class="date" data-key="edu.2.date">Jan 2022 – Dez 2025</p></div>
+            </article>
+            <article class="edu-item">
+              <div class="edu-logo cert" aria-hidden="true">FIAP</div>
+              <div><h4>Big Data & Analytics</h4><p data-key="edu.3.type">Certificação · FIAP</p><p class="date">2024</p></div>
+            </article>
+            <div class="languages-panel">
+              <h3 data-key="languages">Idiomas</h3>
+              <div class="language-row"><span data-key="portuguese">Português</span><strong data-key="native">Nativo</strong></div>
+              <div class="language-row"><span data-key="english">Inglês</span><strong>B1–B2 (CEFR)</strong></div>
+              <p data-key="malta">Intercâmbio de inglês em Malta, com vivência internacional e multicultural.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-                    <button class="filters__button" data-target="#skills">
-                        Skills
-                    </button>
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="skills-title" data-key="skills.title">Competências técnicas</h2>
+          <p data-key="skills.subtitle">Tecnologias aplicadas ao desenvolvimento de soluções para problemas reais de negócio.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true"><span>↔</span></div>
+            <h3 data-key="skill.automation">Automação e integração</h3>
+            <p data-key="skill.automation.desc">Fluxos automatizados, integração entre plataformas e redução de rotinas manuais.</p>
+            <div class="skill-chips"><span>Python</span><span>REST APIs</span><span>Webhooks</span><span>Power Automate</span><span>Selenium</span><span>Playwright</span><span>PyQt5</span><span>JSON / XML</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon bars-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3 data-key="skill.data">Dados e Business Intelligence</h3>
+            <p data-key="skill.data.desc">Consultas, validação, visualização e análise de informações operacionais.</p>
+            <div class="skill-chips"><span>SQL</span><span>Oracle Database</span><span>PostgreSQL</span><span>Power BI</span><span>Excel</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true"><span>▦</span></div>
+            <h3 data-key="skill.business">Sistemas e negócios</h3>
+            <p data-key="skill.business.desc">Melhoria de processos e suporte a operações em ambiente corporativo regulado.</p>
+            <div class="skill-chips"><span>Salesforce</span><span>Jira</span><span data-key="skill.validation">Validação de dados</span><span data-key="skill.process">Melhoria de processos</span><span data-key="skill.contracts">Gestão de contratos</span><span>HTML / CSS</span><span>JavaScript</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-                    <button class="filters__button" data-target="#experiencias">
-                        Experiências
-                    </button>
-                </ul>
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading projects-heading">
+          <div><h2 id="projects-title" data-key="projects.title">Projetos pessoais</h2><p data-key="projects.subtitle">Uma seleção de projetos públicos que marcaram minha evolução em programação e desenvolvimento web.</p></div>
+          <a class="text-link" href="https://github.com/RenanKovachich" target="_blank" rel="noopener noreferrer" data-key="projects.github">Ver GitHub</a>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filtrar projetos" data-aria="filters">
+          <button type="button" data-filter="all" class="filter active" aria-pressed="true" data-key="filters.all">Todos</button>
+          <button type="button" data-filter="python" class="filter" aria-pressed="false">Python</button>
+          <button type="button" data-filter="web" class="filter" aria-pressed="false">Web</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <a class="project-image" href="https://renankovachich.github.io/Responsive-Admin-Dashboard/" target="_blank" rel="noopener noreferrer" aria-label="Dashboard administrativo"><img src="assets/dashboard.svg" alt="Prévia do dashboard administrativo" data-alt="project.dashboard.alt" loading="lazy" width="646" height="331"></a>
+            <div class="project-body"><span class="project-category">Web · Dashboard</span><h3 data-key="project.dashboard.title">Dashboard administrativo</h3><p data-key="project.dashboard.desc">Interface responsiva para visualização e organização de informações.</p><a href="https://renankovachich.github.io/Responsive-Admin-Dashboard/" target="_blank" rel="noopener noreferrer" data-key="projects.view">Ver projeto</a></div>
+          </article>
+          <article class="project-card" data-category="python">
+            <a class="project-image" href="https://github.com/RenanKovachich/Beecrowd-Python-Iniciantes" target="_blank" rel="noopener noreferrer"><img src="assets/beecrowd.svg" alt="Prévia dos exercícios Beecrowd" data-alt="project.beecrowd.alt" loading="lazy" width="646" height="331"></a>
+            <div class="project-body"><span class="project-category" data-key="project.beecrowd.category">Python · Algoritmos</span><h3>Beecrowd Python</h3><p data-key="project.beecrowd.desc">Soluções de desafios de lógica e programação em Python.</p><a href="https://github.com/RenanKovachich/Beecrowd-Python-Iniciantes" target="_blank" rel="noopener noreferrer" data-key="projects.code">Ver código</a></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <a class="project-image" href="https://renankovachich.github.io/Website_Model_Sustainability/index.html" target="_blank" rel="noopener noreferrer"><img src="assets/sus.svg" alt="Prévia do website de sustentabilidade" data-alt="project.sus.alt" loading="lazy" width="646" height="331"></a>
+            <div class="project-body"><span class="project-category">Web · HTML / CSS</span><h3 data-key="project.sus.title">Website de sustentabilidade</h3><p data-key="project.sus.desc">Projeto web dedicado à apresentação de conceitos de sustentabilidade.</p><a href="https://renankovachich.github.io/Website_Model_Sustainability/index.html" target="_blank" rel="noopener noreferrer" data-key="projects.view">Ver projeto</a></div>
+          </article>
+          <article class="project-card" data-category="python">
+            <a class="project-image" href="https://github.com/RenanKovachich/2048Game" target="_blank" rel="noopener noreferrer"><img src="assets/2048.svg" alt="Prévia do jogo 2048 em Python" data-alt="project.2048.alt" loading="lazy" width="644" height="329"></a>
+            <div class="project-body"><span class="project-category">Python</span><h3>2048 Game</h3><p data-key="project.2048.desc">Projeto de jogo desenvolvido com Python para praticar lógica de programação.</p><a href="https://github.com/RenanKovachich/2048Game" target="_blank" rel="noopener noreferrer" data-key="projects.code">Ver código</a></div>
+          </article>
+          <article class="project-card" data-category="python">
+            <a class="project-image" href="https://github.com/RenanKovachich/ChessGame" target="_blank" rel="noopener noreferrer"><img src="assets/chess.svg" alt="Prévia do projeto de xadrez em Python" data-alt="project.chess.alt" loading="lazy" width="644" height="329"></a>
+            <div class="project-body"><span class="project-category">Python</span><h3>Chess Game</h3><p data-key="project.chess.desc">Projeto pessoal com a implementação de um jogo de xadrez em Python.</p><a href="https://github.com/RenanKovachich/ChessGame" target="_blank" rel="noopener noreferrer" data-key="projects.code">Ver código</a></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <a class="project-image" href="https://renankovachich.github.io/APS-1.0/" target="_blank" rel="noopener noreferrer"><img src="assets/aps.svg" alt="Prévia do website de energia solar" data-alt="project.aps.alt" loading="lazy" width="646" height="331"></a>
+            <div class="project-body"><span class="project-category">Web · HTML / CSS</span><h3 data-key="project.aps.title">Website de energia solar</h3><p data-key="project.aps.desc">Projeto acadêmico sobre energia solar e sua aplicação.</p><a href="https://renankovachich.github.io/APS-1.0/" target="_blank" rel="noopener noreferrer" data-key="projects.view">Ver projeto</a></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <a class="project-image" href="https://renankovachich.github.io/StarBucks-Website/" target="_blank" rel="noopener noreferrer"><img src="assets/starbucks.svg" alt="Prévia do estudo de interface web" data-alt="project.starbucks.alt" loading="lazy" width="646" height="331"></a>
+            <div class="project-body"><span class="project-category">Web · Front-end</span><h3 data-key="project.starbucks.title">Estudo de interface web</h3><p data-key="project.starbucks.desc">Projeto de prática de desenvolvimento front-end, inspirado em um website comercial.</p><a href="https://renankovachich.github.io/StarBucks-Website/" target="_blank" rel="noopener noreferrer" data-key="projects.view">Ver projeto</a></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <a class="project-image" href="https://renankovachich.github.io/MarioGame-Html-Css-Js/" target="_blank" rel="noopener noreferrer"><img src="assets/mario.svg" alt="Prévia do projeto de jogo de navegador" data-alt="project.mario.alt" loading="lazy" width="646" height="331"></a>
+            <div class="project-body"><span class="project-category">Web · JavaScript</span><h3 data-key="project.mario.title">Jogo de navegador</h3><p data-key="project.mario.desc">Exercício de interação e lógica com HTML, CSS e JavaScript.</p><a href="https://renankovachich.github.io/MarioGame-Html-Css-Js/" target="_blank" rel="noopener noreferrer" data-key="projects.view">Ver projeto</a></div>
+          </article>
+        </div>
+        <p class="projects-note" data-key="projects.note">As soluções corporativas desenvolvidas na CCEE não são publicadas neste portfólio.</p>
+      </div>
+    </section>
 
-                <div class="filters__sections">
-                    <!--=============== PROJETOS ===============-->
-                    <div class="projects__content grid filters__active" data-content id="projects">
-
-                        <article class="projects__card">
-                            <img src="./assets/2048.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Python Project</span>
-                                    <h3 class="projects__title">2048 Game</h3>
-                                    <a href="https://github.com/RenanKovachich/2048Game" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/chess.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Python Project</span>
-                                    <h3 class="projects__title">Chess Game</h3>
-                                    <a href="https://github.com/RenanKovachich/ChessGame" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/beecrowd.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Python Projeto</span>
-                                    <h3 class="projects__title">Beecrowd Categoria Iniciante</h3>
-                                    <a href="https://github.com/RenanKovachich/Beecrowd-Python-Iniciantes" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/sus.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Website</span>
-                                    <h3 class="projects__title">Website sobre sustentabildade</h3>
-                                    <a href="https://renankovachich.github.io/Website_Model_Sustainability/index.html" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/starbucks.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Website</span>
-                                    <h3 class="projects__title">Website Starbucks</h3>
-                                    <a href="https://renankovachich.github.io/StarBucks-Website/" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/dashboard.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Website</span>
-                                    <h3 class="projects__title">Dashboard de um Administrador</h3>
-                                    <a href="https://renankovachich.github.io/Responsive-Admin-Dashboard/" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/mario.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Game Website</span>
-                                    <h3 class="projects__title">Jogo do Mario no Navegador</h3>
-                                    <a href="https://renankovachich.github.io/MarioGame-Html-Css-Js/" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="./assets/aps.svg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Website</span>
-                                    <h3 class="projects__title">Site sobre Energia solar</h3>
-                                    <a href="https://renankovachich.github.io/APS-1.0/" target="_blank" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!--=============== SKILLS ===============-->
-                    <div class="skills__content grid" data-content id="skills">
-                        <div class="skills__area">
-                            <h3 class="skills__title">Frontend Developer</h3>
-    
-                            <div class="skills__box">
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">HTML</h3>
-                                            <span class="skills__level">Intermediário</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">CSS</h3>
-                                            <span class="skills__level">Intermediário</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Figma</h3>
-                                            <span class="skills__level">Básico</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">JavaScript</h3>
-                                            <span class="skills__level">Básico</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skills__area">
-                            <h3 class="skills__title">Backend Developer</h3>
-    
-                            <div class="skills__box">
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Python</h3>
-                                            <span class="skills__level">Intermediário</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Pacote Office</h3>
-                                            <span class="skills__level">Intermediário</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">PostgreSQL</h3>
-                                            <span class="skills__level">Básico</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Java</h3>
-                                            <span class="skills__level">Básico</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skills__area">
-                            <h3 class="skills__title">Softskills</h3>
-    
-                            <div class="skills__box">
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Autodidata</h3>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Determinação</h3>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Agilidade</h3>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Paciência</h3>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Persistência</h3>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Boa comunicação</h3>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skills__area">
-                            <h3 class="skills__title">Linguagens</h3>
-    
-                            <div class="skills__box">
-                                <div class="skills__group">
-
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Português</h3>
-                                            <span class="skills__level">Nativo</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Inglês</h3>
-                                            <span class="skills__level">Avançado</span>
-                                        </div>
-                                    </div>                                    
-        
-                                </div> <!--skills_group-->
-                                
-                                
-                            </div> <!--skills_box-->
-                        </div> <!--skills__area-->
-
-                    </div> <!--skills__content grid-->
-
-                    <div class="experiencias__content grid" data-content id="experiencias">
-                        <div class="experiencias__area">
-                            
-                            <h3 class="experiencias__title">Estágio</h3>
-                            <div class="experiencias__box">
-                                <div class="experiencias__group">
-
-                                    <div class="experiencias__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="experiencias__name">Câmara de Comercialização de Energia Elétrica - CCEE</h3>
-                                            <span class="experiencias__level">Maio/2024 - Atualmente</span>
-                                        </div>
-                                    </div>
-
-        
-                                </div>
-                            </div>
-
-                        </div> <!--experiencias__area-->
-
-                        <div class="experiencias__area">
-                            
-                            <h3 class="experiencias__title">Jovem Aprendiz</h3>
-                            <div class="experiencias__box">
-                                <div class="experiencias__group">
-
-                                    <div class="experiencias__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="experiencias__name">Centro Universitário Belas Artes de São Paulo - FEBASP</h3>
-                                            <span class="experiencias__level">Abril/2023 - Abril/2024</span>
-                                        </div>
-                                    </div>
-
-        
-                                </div>
-                            </div>
-
-                        </div> <!--experiencias__area-->
-
-                    </div> <!--experiencias__content grid-->
-
-                </div>
-            </section>
-        </main> 
-
-        <!--=============== FOOTER ===============-->
-        <footer class="footer container">
-            <span class="footer__copy">
-                &#169; Renan Kovachich
-            </span>
-        </footer>
-
-        <!--=============== SCROLLREVEAL ===============-->
-        <script src="./js/scrollreveal.min.js"></script>
-
-        <!--=============== MAIN JS ===============-->
-        <script src="./js/main.js"></script>
-    </body>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div><h2 id="contact-title" data-key="contact.title">Vamos conversar?</h2><p data-key="contact.subtitle">Estou aberto a novas oportunidades em automação, dados e integração de sistemas, no Brasil e no exterior.</p></div>
+        <div class="contact-actions"><a class="button contact-email" href="mailto:renankor5@gmail.com">renankor5@gmail.com</a><a class="button contact-linkedin" href="https://www.linkedin.com/in/renan-kovachich/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Renan Kovachich</span><a href="#top" data-key="footer.top">Voltar ao topo</a></div></footer>
+  <script src="./js/main.js" defer></script>
+</body>
 </html>
